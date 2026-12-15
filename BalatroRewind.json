@@ -1,0 +1,14 @@
+{
+	"id": "BalatroRewind",
+	"name": "Balatro Rewind",
+	"author": ["KuranV"],
+	"description": "Adds a Rewind button to the in-game Options menu. Rewind a singleplayer run by 10 to 60 seconds of play.",
+	"prefix": "rewind",
+	"main_file": "main.lua",
+	"priority": 0,
+	"badge_colour": "4BC292",
+	"display_name": "Rewind",
+	"version": "1.0.0",
+	"dependencies": ["Steamodded (>=1.0.0~)"],
+	"conflicts": []
+}
